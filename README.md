@@ -142,7 +142,7 @@ Flutter Developer with hands-on backend experience
 Open to Flutter and e-commerce related opportunities
 
 
-[Download APK]([https://github.com/USERNAME/REPO/releases/download/v1.0.0/app-release.apk](https://github.com/Sayedmoanis/Etoile_E_commerce/releases/tag/v1.0))
+![Home Screen]([https://github.com/Sayedmoanis/Etoile_E_commerce/releases/download/v1.0.0/home.png](https://github.com/Sayedmoanis/Etoile_E_commerce/releases/tag/v1.0))
 
 
 
