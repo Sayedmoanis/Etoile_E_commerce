@@ -1,8 +1,5 @@
 # Etoile_E_commerce
-
-
-تمام 👌
-ده README مرتب، واضح، وprofessional ينفع يتحط مباشرة على GitHub، ومقسّم بعناوين وفروع، ومن غير لغة AI:
+:
 
 
 ---
